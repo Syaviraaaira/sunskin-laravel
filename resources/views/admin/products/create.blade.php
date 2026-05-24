@@ -5,7 +5,7 @@
         </h2>
     </x-slot>
 
-    <div class="py-12">
+    <div class="py-0">
         <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="bg-white/80 backdrop-blur-md overflow-hidden shadow-sm sm:rounded-3xl border border-white">
                 <div class="p-8 text-sun-900">

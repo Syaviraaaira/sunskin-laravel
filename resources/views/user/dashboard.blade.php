@@ -5,11 +5,11 @@
         </h2>
     </x-slot>
 
-    <div class="py-12">
+    <div class="py-0">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
             
             <!-- Hero Banner -->
-            <div class="bg-gradient-to-r from-blush-100 to-nude overflow-hidden shadow-sm sm:rounded-3xl border border-white p-8 md:p-12 relative">
+            <div class="bg-gradient-to-r from-blush-100 to-sun-50 overflow-hidden shadow-sm sm:rounded-lg border border-white p-8 md:p-12 relative">
                 <div class="md:w-2/3 relative z-10">
                     <h3 class="text-3xl font-outfit font-bold text-sun-900 mb-4">Discover Your Perfect Skincare Routine</h3>
                     <p class="text-sun-700 text-lg mb-8 leading-relaxed">Let our AI analyze your skin type and concerns to recommend the perfect products customized just for you.</p>
@@ -29,7 +29,7 @@
             <!-- Stats & History Grid -->
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- Stat Card -->
-                <div class="bg-white/80 backdrop-blur-md overflow-hidden shadow-sm sm:rounded-3xl border border-white p-6 text-center transition transform hover:-translate-y-1">
+                <div class="bg-white/90 backdrop-blur-md overflow-hidden shadow-sm sm:rounded-lg border-t-4 border-t-sun-500 border-l border-r border-b border-white p-6 text-center transition transform hover:-translate-y-1">
                     <div class="inline-flex items-center justify-center w-16 h-16 rounded-full bg-cream text-sun-600 mb-4 shadow-inner">
                         <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
                     </div>
@@ -38,14 +38,14 @@
                 </div>
 
                 <!-- History -->
-                <div class="md:col-span-2 bg-white/70 backdrop-blur-md overflow-hidden shadow-sm sm:rounded-3xl border border-white p-8">
+                <div class="md:col-span-2 bg-white/90 backdrop-blur-md overflow-hidden shadow-sm sm:rounded-lg border-t-4 border-t-blush-500 border-l border-r border-b border-white p-8">
                     <div class="flex justify-between items-center mb-6">
                         <h3 class="text-xl font-outfit font-semibold text-sun-900">Recent History</h3>
                     </div>
                     
                     <div class="space-y-4">
                         @forelse ($consultations as $consultation)
-                            <div class="p-4 bg-sun-50/50 rounded-2xl border border-sun-100 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 transition hover:bg-sun-50">
+                            <div class="p-4 bg-sun-50/50 rounded-lg border border-sun-100 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 transition hover:bg-sun-50">
                                 <div>
                                     <div class="flex items-center gap-2 mb-1">
                                         <span class="px-2.5 py-0.5 rounded-full text-xs font-medium bg-nude text-sun-800">

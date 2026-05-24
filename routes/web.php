@@ -9,7 +9,7 @@ use App\Http\Controllers\User\ConsultationController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return view('welcome');
+    return view('landing');
 });
 
 Route::get('/dashboard', function () {
